@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- Only for System.Windows.Media.MediaPlayer in the music player. -->
+    <UseWPF>true</UseWPF>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>2.0.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Both frameworks have a Button, a MessageBox and so on. The forms use those of Windows Forms. -->
+    <Using Include="System.IO" />
+    <Using Remove="System.Windows" />
+    <Using Remove="System.Windows.Controls" />
+    <Using Remove="System.Windows.Media" />
+    <Using Remove="System.Windows.Input" />
+    <Using Remove="System.Windows.Data" />
+    <Using Remove="System.Windows.Documents" />
+    <Using Remove="System.Windows.Media.Imaging" />
+    <Using Remove="System.Windows.Navigation" />
+    <Using Remove="System.Windows.Shapes" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\HotelManager.Data\HotelManager.Data.csproj" />
+    <InternalsVisibleTo Include="HotelManager.Tests" />
+  </ItemGroup>
+</Project>
