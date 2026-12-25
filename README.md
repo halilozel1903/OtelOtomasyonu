@@ -4,6 +4,14 @@
 
 A Windows desktop app for a small hotel, written in C# with Windows Forms and SQLite. The project started in 2017 as a first step into C# and databases (*Otel Otomasyonu*), and was rewritten for .NET 10 in 2026.
 
+| Booking | Guests |
+| :---: | :---: |
+| <img src="docs/screenshots/booking.png" width="420" alt="Booking"> | <img src="docs/screenshots/guests.png" width="420" alt="Guests"> |
+| **Menu** | **Sign in** |
+| <img src="docs/screenshots/menu.png" width="420" alt="Menu"> | <img src="docs/screenshots/sign-in.png" width="320" alt="Sign in"> |
+
+The guests in the pictures are examples from the tests.
+
 ## Features
 
 - **Sign in**: the first start asks for a user name and password. Only a salted hash of the password is stored.
